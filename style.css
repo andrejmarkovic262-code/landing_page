@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Reboot, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.nav-hero{
+    background-color: #1F2937;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+header .logo a{
+    font-size: 24px;
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+header ul li a{
+    color: #F9FAF8;
+    text-decoration: none;
+    font-size: 18px;
+}
